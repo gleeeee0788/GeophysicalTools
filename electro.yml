@@ -290,7 +290,7 @@ dependencies:
   - notebook-shim=0.2.4
   - nspr=4.36
   - nss=3.100
-  - numpy=1.26.4
+  # - numpy=1.26.4
   - numpydoc=1.8.0
   - ocl-icd=2.3.2
   - openblas=0.3.28
