@@ -1,0 +1,9 @@
+File name:	g2duo
+Locality:	
+Note:	
+Meas. type:	GPS Manual
+Meas. mode:	Combined
+Cal./Depth:	F-40m, Hi
+Meas. time:	1.0 s
+Probe:	CMD-Duo	SN: 20120722 v2.7
+Control unit:	20110714 v4.5

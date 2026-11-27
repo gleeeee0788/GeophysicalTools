@@ -1,0 +1,9 @@
+File name:	roveL
+Locality:	
+Note:	
+Meas. type:	GPS Continual
+Meas. mode:	Combined
+Cal./Depth:	F-Ground, Lo
+Meas. time:	0.2 s
+Probe:	CMD-MiniExplorer, shortest dipole has index 1	SN: 15100366 v2.6
+Control unit:	20110714 v4.5

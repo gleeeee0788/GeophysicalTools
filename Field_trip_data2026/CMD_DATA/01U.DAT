@@ -1,0 +1,3 @@
+x [m]	y [m]	Date	Time	Cond.1 [mS/m]	Inph.1 [ppt]	Error1 [%]	Cond.2 [mS/m]	Inph.2 [ppt]	Error2 [%]	Cond.3 [mS/m]	Inph.3 [ppt]	Error3 [%]	Inv.Cond.1 [mS/m]	Inv.Cond.2 [mS/m]	Inv.Thick [m]	Inv.RMS [%]	Note
+0.0	0.0	11/05/2026	13:47:03.13	-1632.61	2.62	1.7	-234.17	-10.32	0.9	-75.16	-18.91	1.0	-1.00	-1.00	-1.0	-1.0
+0.0	0.0	11/05/2026	13:48:21.11	2.70	2.30	2.7	5.47	2.87	0.3	6.43	3.50	1.4	1.07	11.48	0.4	12.4
